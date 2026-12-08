@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TruthGuard AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="brand">🛡️ TruthGuard <span>AI</span></div>
+        <p>Verify before you trust. Think before you share.</p>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h1>Is it true or just a trick?</h1>
+            <p>Analyze suspicious messages, news, and official announcements.</p>
+        </section>
+
+        <form method="POST" enctype="multipart/form-data">
+            <label for="content_type">Choose what you want to check</label>
+            <select name="content_type" id="content_type">
+                <option value="scam">Scam message / email</option>
+                <option value="news">News or information</option>
+                <option value="announcement">Holiday / half-day / official announcement</option>
+            </select>
+
+            <label for="message">Paste your message or claim</label>
+            <textarea id="message" name="message" rows="7"
+                placeholder="Paste the suspicious message, news, or announcement here..."></textarea>
+            <label for="image">Upload a notice or news picture (optional)</label>
+            <input type="file" id="image" name="image" accept="image/*">
+            <button type="submit">Analyze with AI →</button>
+        </form>
+
+        {% if error %}
+            <section class="notice error"><strong>Problem:</strong> {{ error }}</section>
+        {% endif %}
+
+        {% if result %}
+            <section class="result">
+                <h2>TruthGuard Analysis</h2>
+                <div class="answer">{{ result_html|safe }}</div>
+            </section>
+        {% endif %}
+
+        <p class="disclaimer">
+            Disclaimer: AI can make mistakes. Results are guidance, not a guarantee.
+            Always confirm important announcements through official channels.
+        </p>
+    </main>
+
+    <footer>TruthGuard AI · Python + Flask + AI</footer>
+</body>
+</html>

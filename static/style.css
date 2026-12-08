@@ -1,0 +1,177 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    background: #07111f;
+    color: #edf5ff;
+    min-height: 100vh;
+    background-image:
+        radial-gradient(circle at 15% 10%, rgba(32, 200, 182, 0.10), transparent 30%),
+        radial-gradient(circle at 85% 80%, rgba(37, 99, 235, 0.10), transparent 30%);
+}
+
+header {
+    padding: 25px 8%;
+    border-bottom: 1px solid rgba(80, 130, 170, 0.2);
+    background: rgba(7, 17, 31, 0.85);
+}
+
+.brand {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.brand span {
+    color: #35e0ce;
+}
+
+header p,
+.intro p {
+    color: #9db2c9;
+}
+
+main {
+    width: 90%;
+    max-width: 850px;
+    margin: 65px auto;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.intro h1 {
+    font-size: clamp(30px, 5vw, 46px);
+    margin-bottom: 14px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+}
+
+.intro p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+form,
+.result,
+.notice {
+    background: rgba(17, 36, 58, 0.85);
+    border: 1px solid rgba(70, 120, 160, 0.3);
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(12px);
+}
+
+label {
+    display: block;
+    margin: 18px 0 10px;
+    font-weight: 600;
+    color: #dcecff;
+    font-size: 14px;
+}
+
+select,
+textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #34516e;
+    border-radius: 11px;
+    background: #09192b;
+    color: white;
+    font: inherit;
+    outline: none;
+    transition: 0.25s ease;
+}
+
+select:focus,
+textarea:focus {
+    border-color: #35e0ce;
+    box-shadow: 0 0 0 3px rgba(53, 224, 206, 0.12);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 145px;
+    line-height: 1.6;
+}
+
+button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 16px;
+    border: none;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #20c8b6, #35e0ce);
+    color: #061521;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(32, 200, 182, 0.25);
+}
+
+.result {
+    border-color: rgba(53, 224, 206, 0.45);
+}
+
+.result h2 {
+    color: #35e0ce;
+    font-size: 21px;
+}
+
+
+.answer {
+    line-height: 1.9;
+    color: #d5e5f5;
+}
+
+.error {
+    border-color: #d66a6a;
+    color: #ffd0d0;
+}
+
+.disclaimer {
+    color: #8fa6bd;
+    font-size: 13px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    color: #8095aa;
+    border-top: 1px solid rgba(80, 130, 170, 0.2);
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px 6%;
+    }
+
+    main {
+        width: 92%;
+        margin: 40px auto;
+    }
+
+    form,
+    .result,
+    .notice {
+        padding: 21px;
+    }
+}
