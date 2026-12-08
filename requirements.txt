@@ -1,3 +1,9 @@
 Flask
-openai
+gunicorn
 python-dotenv
+google-genai
+tavily-python
+Pillow
+pytesseract
+Markdown
+bleach
